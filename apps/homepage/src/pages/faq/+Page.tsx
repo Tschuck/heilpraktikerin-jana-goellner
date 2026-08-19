@@ -116,6 +116,7 @@ export default function FaqView() {
                 Krankenversicherungen oder Zusatzversicherungen erstatten die Kosten je nach Tarif ganz oder teilweise.
                 Bitte informieren Sie sich hierzu vorab bei Ihrer Versicherung.
               </TextContent>
+              <TextContent>-Eine Rechnung nach GebüH ist möglich.-</TextContent>
             </div>
             <div className="flex flex-col gap-4">
               <Header type="b">Kann ich auch kommen, wenn keine klare Diagnose vorliegt?</Header>
